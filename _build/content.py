@@ -49,7 +49,7 @@ HONORS = [
     ('2026', 'Infra Global ESG Awards', 'deal recognition',
      'Naturion’s inaugural financing was named ESG Nature Finance Deal of the Year and ESG Agribusiness Deal of the Year. The awards went to DC Advisory as Naturion’s exclusive financial adviser. I worked on the financing as the lead analyst and designed and ran the pricing study presented to lenders. <a href="https://www.dcadvisory.com/news-deals-insights/dc-advisory-in-the-press/dc-advisory-wins-esg-agribusiness-deal-of-the-year-and-esg-nature-finance-deal-of-the-year-at-the-infra-global-esg-awards-2026/">DC Advisory’s announcement</a>.'),
     ('2024', 'David S. Hu Award in Economics', 'University of Chicago',
-     'Given for excellence in economics coursework and creativity in the senior thesis. Awarded for <i>Green Trade</i>. <a href="https://socialsciences.uchicago.edu/node/32896">Department announcement</a>.'),
+     'Given for excellence in economics coursework and creativity in the senior thesis. Awarded for <i>Green Trade</i>. <a href="https://economics.uchicago.edu/news/2024-undergraduate-awards-announced-annual-bbq">Department announcement</a>.'),
     ('2024', 'Manley Thompson Book Prize', 'Department of Philosophy, University of Chicago',
      'Awarded for the senior thesis, <i>Beyond Scientific Validity</i>.'),
     ('2024', 'First student to win the top thesis prize in both economics and philosophy', 'University of Chicago', ''),
