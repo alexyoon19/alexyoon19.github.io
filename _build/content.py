@@ -20,10 +20,10 @@ BIO = [
     'Before Columbia, I spent two years in energy &amp; infrastructure investment banking at DC Advisory, where I was part of the first analyst cohort in the NY team. Prior to that, I studied economics, philosophy, and physics at the University of Chicago. There I wrote award-winning honors theses in two fields: one with Esteban Rossi-Hansberg on the pricing of renewable energy certificates, and one with Robert Pippin on art as a ground of normativity. You can find them <a href="research.html">here</a>. I completed my high school education at Choate Rosemary Hall, where I graduated cum laude and was editor-in-chief of the school newspaper.',
     ('My professional work has stayed close to one subject: how energy and infrastructure are financed and built, and how geopolitics shapes both. '
      'I have seen it from several seats. '
-     'Beyond DC Advisory, I have worked at an infrastructure investor (Copenhagen Infrastructure Partners), an investment bank (RBC Capital Markets), '
+     'Beyond DC Advisory, I have worked at an infrastructure fund (Copenhagen Infrastructure Partners), an investment bank (RBC Capital Markets), '
      'a law firm (Milbank), and a foreign policy think tank (the Council on Foreign Relations). '
-     'Together they showed me how capital, contracts, and policy decide what gets built. '
-     'That view still shapes the questions I ask in my research.'),
+     'The perspectives I gained from each of those seats showed me how capital, contracts, and policy decide what gets built, '
+     'and that view still shapes the questions I ask in my research.'),
     ('Most of what I am intellectually interested in sits at the intersection of physics, philosophy, and economics. '
      'Some of my creative interests include film, music, hermeneutic theory, and tragic art (from Greek tragedy to paintings to opera). '
      'You can find some of my informal writings on these topics <a href="working.html#blog">here</a>.'),
